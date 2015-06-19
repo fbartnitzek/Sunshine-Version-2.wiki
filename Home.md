@@ -6,3 +6,5 @@ Welcome to the Sunshine-Version-2 wiki!
 2. ListView per day for 7days (min, max, rain, precipitation-sum)
 2. ListView per 3h for first 5 days (time-range: Mo-So, 9-12, min, max, precipitation: 3mm, rain-symbol, humidity 97%)
 2. DetailView per 3h: native json
+
+- Debug MenuItem: view_intent with complete url to browser
